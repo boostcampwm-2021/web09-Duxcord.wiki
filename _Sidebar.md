@@ -7,24 +7,24 @@
 </ul>
 <h2>프로젝트 🦆</h2>
 <ul>
-  <li><a href="https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=317%3A4063">Figma-프로토타입,기획서</a></li>
-  <li><a href="https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0">Backlog</a></li>
+  <li><a href="https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=317%3A4063">🎨 Figma-프로토타입,기획서</a></li>
+  <li><a href="https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0">🗂 Backlog</a></li>
 </ul>
 <h2>멘토링 🦆</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐶 1주차</a></li>
 </ul>
 <h2>데일리 스크럼 🦆</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🍎 1주차</a></li>
 </ul>
 <h2>데일리 회고 🦆</h2>
 <ul>
-  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">🌷 1주차</a></li>
 </ul>
 <h2>회의록 🦆</h2>
 <ul>
-  <li>1주차
+  <li>⚽️ 1주차
     <ul>
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.25-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/25 월</a></li>
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.26-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/26 화</a></li>
