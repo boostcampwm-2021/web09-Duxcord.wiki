@@ -1,5 +1,3 @@
-# 🦆 Duxcord 🦆
-
 <img src="https://i.imgur.com/DCdfQJF.png" width="300px"/>
 
 ## 🐤 프로젝트 소개
