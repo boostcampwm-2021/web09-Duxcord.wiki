@@ -1,28 +1,28 @@
 <h1>🦆 <a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">Duxcord</a> 🦆</h1>
-<h2>F4 🦆</h2>
+<h2>F4</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%86%8C%EA%B0%9C">🤗 우리팀 소개</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EA%B7%9C%EC%B9%99">😝 우리팀 규칙</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9A%B0%EB%A6%AC%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98">🧐 우리팀 컨벤션</a></li>
 </ul>
-<h2>프로젝트 🦆</h2>
+<h2>프로젝트</h2>
 <ul>
   <li><a href="https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=317%3A4063">🎨 Figma-프로토타입,기획서</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0">🗂 Backlog</a></li>
 </ul>
-<h2>멘토링 🦆</h2>
+<h2>멘토링</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐶 1주차</a></li>
 </ul>
-<h2>데일리 스크럼 🦆</h2>
+<h2>데일리 스크럼</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🍎 1주차</a></li>
 </ul>
-<h2>데일리 회고 🦆</h2>
+<h2>데일리 회고</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">🌷 1주차</a></li>
 </ul>
-<h2>회의록 🦆</h2>
+<h2>회의록</h2>
 <ul>
   <li>⚽️ 1주차
     <ul>
