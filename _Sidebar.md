@@ -29,6 +29,7 @@
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.25-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/25 월</a></li>
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.26-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/26 화</a></li>
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.27-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/27 수</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.28-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/28 목</a></li>
     </ul>
   </li>
 </ul>
