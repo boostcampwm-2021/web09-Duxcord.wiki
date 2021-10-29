@@ -14,6 +14,10 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐶 1주차</a></li>
 </ul>
+<h2>개발 일지</h2>
+<ul>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EB%B2%95%F0%9F%93%9A">테스트 코드 작성법<a/></li>
+</ul>
 <h2>데일리 스크럼</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🍎 1주차</a></li>
