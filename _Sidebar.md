@@ -21,7 +21,7 @@
 <h2>데일리 스크럼</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🍎 1주차</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🍎 2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC">🫐 2주차</a></li>
 </ul>
 <h2>데일리 개인 회고</h2>
 <ul>
