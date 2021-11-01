@@ -44,4 +44,14 @@
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.29-(%EA%B8%88)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/29 금</a></li>
     </ul>
   </li>
+  <li>🏀 2주차
+    <ul>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.1-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/1 월</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">11/2 화</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">11/3 수</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">11/4 목</a></li>
+      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">11/5 금</a></li>
+    </ul>
+  </li>
+
 </ul>
