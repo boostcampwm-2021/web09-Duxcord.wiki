@@ -26,6 +26,7 @@
 <h2>데일리 개인 회고</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">🌷 1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">🌻 2주차</a></li>
 </ul>
 <h2>위클리 그룹 회고</h2>
 <ul>
