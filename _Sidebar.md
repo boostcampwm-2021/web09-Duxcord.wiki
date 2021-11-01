@@ -9,6 +9,7 @@
 <ul>
   <li><a href="https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=317%3A4063">🎨 Figma-프로토타입,기획서</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0">🗂 Backlog</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">📡 API</a></li>
 </ul>
 <h2>멘토링</h2>
 <ul>
