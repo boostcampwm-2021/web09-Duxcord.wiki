@@ -2,25 +2,12 @@
 
 METHOD | 기능 | URL | 완성
 --|--|--|--
-POST|회원가입|`/user/signup`|✅
+POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</a>|`/user/signup`|✅
 POST|로그인|`/user/signin`|✅
 GET|로그인된 사용자 정보 조회|`/user`|✅
 GET|유저가 속한 그룹 조회|`/user/:userId/groups`|❌
 PATCH|사용자 정보 수정|`/user/:userId`|❌
 
-### POST /user/signup
-
-회원가입
-
-#### req.body
-```
-{
-    "loginID": "loginID",
-    "username": "username",
-    "password": "password"
-}
-```
-#### res
 
 ### POST /user/signin
 
