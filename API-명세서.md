@@ -2,11 +2,52 @@
 
 METHOD | 기능 | URL | 완성
 --|--|--|--
-POST|회원가입|`/signup`|✅
-POST|로그인|`/signin`|✅
+POST|회원가입|`/user/signup`|✅
+POST|로그인|`/user/signin`|✅
+GET|로그인된 사용자 정보 조회|`/user`|✅
 GET|유저가 속한 그룹 조회|`/user/:userId/groups`|❌
 PATCH|사용자 정보 수정|`/user/:userId`|❌
 
+### POST /user/signup
+
+회원가입
+
+#### req.body
+```
+{
+    "loginID": "loginID",
+    "username": "username",
+    "password": "password"
+}
+```
+#### res
+
+### POST /user/signin
+
+로그인
+
+#### res
+
+### POST /user/signout
+
+로그아웃
+
+#### res
+
+### GET /user
+
+로그인된 사용자 정보 조회
+
+#### res
+
+```
+{
+    "loginID": "loginID",
+    "username": "username",
+    "thumbnail": null | "URL",
+    "bio": null | "bio",
+}
+```
 
 ## Group
 
