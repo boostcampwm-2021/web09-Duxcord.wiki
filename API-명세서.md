@@ -14,7 +14,7 @@ METHOD | 기능 | URL | 완성
 --|--|--|--
 GET|그룹에 속한 모든 채널 조회|`/group/:groupId/channel`|❌
 GET|그룹에 속한 모든 유저 조회|`/group/:groupId/members`|❌
-
+POST|그룹 생성|`/group/create`|❌
 
 ## Chat
 
