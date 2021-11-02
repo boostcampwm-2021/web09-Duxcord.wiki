@@ -6,7 +6,7 @@ POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%9A%8C%E
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8">로그인</a>|`/user/signin`|✅
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%A1%9C%EA%B7%B8%EC%95%84%EC%9B%83">로그아웃</a>|`/user/signout`|
 GET|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%90%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C">로그인된 사용자 정보 조회</a>|`/user`|✅
-GET|유저가 속한 그룹 조회|`/user/groups`|❌
+GET|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9C%A0%EC%A0%80%EA%B0%80-%EC%86%8D%ED%95%9C-%EB%AA%A8%EB%93%A0-%EA%B7%B8%EB%A3%B9-%EC%A1%B0%ED%9A%8C">유저가 속한 그룹 조회</a>|`/user/groups`|❌
 GET|유저 정보 조회|`/user/profile`|❌
 PATCH|유저 정보 수정|`/user/profile`|❌
 
