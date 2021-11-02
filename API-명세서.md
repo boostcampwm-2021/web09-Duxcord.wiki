@@ -55,7 +55,7 @@ METHOD | 기능 | URL | 완성
 --|--|--|--
 GET|그룹에 속한 모든 채널 조회|`/group/:groupId/channel`|❌
 GET|그룹에 속한 모든 유저 조회|`/group/:groupId/members`|❌
-POST|그룹 생성|`/group/create`|❌
+POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0-:-POST--group-create">그룹 생성</a>|`/group/create`|❌
 
 ## Chat
 
