@@ -44,12 +44,11 @@
 
 ## 🐤 기술 스택
 
-<확정은 내일 하려고 합니다>
 - Language : TypeScript
-- Front : React, Redux
+- Front : React, Redux, SWR, styled-components
 - Back : node.js, express, TypeORM
 - Test : Jest, React Testing Library
-- Database : MYSQL
+- Database : MySQL
 - CI : Github Issue, Project
 - CD : Github Action
 
