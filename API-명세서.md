@@ -4,7 +4,7 @@ METHOD | 기능 | URL | 완성
 --|--|--|--
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85">회원가입</a>|`/user/signup`|✅
 POST|로그인|`/user/signin`|✅
-GET|로그인된 사용자 정보 조회|`/user`|✅
+GET|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EB%90%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C">로그인된 사용자 정보 조회</a>|`/user`|✅
 GET|유저가 속한 그룹 조회|`/user/:userId/groups`|❌
 PATCH|사용자 정보 수정|`/user/:userId`|❌
 
@@ -21,20 +21,6 @@ PATCH|사용자 정보 수정|`/user/:userId`|❌
 
 #### res
 
-### GET /user
-
-로그인된 사용자 정보 조회
-
-#### res
-
-```
-{
-    "loginID": "loginID",
-    "username": "username",
-    "thumbnail": null | "URL",
-    "bio": null | "bio",
-}
-```
 
 ## Group
 
