@@ -15,7 +15,6 @@ PATCH|유저 정보 수정|`/user/profile`|❌
 
 METHOD | 기능 | URL | 완성
 --|--|--|--
-GET|그룹에 속한 모든 채널 조회|`/group/:groupId/channel`|❌
 GET|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%EC%97%90-%EC%86%8D%ED%95%9C-%EB%AA%A8%EB%93%A0-%EC%9C%A0%EC%A0%80-%EC%A1%B0%ED%9A%8C">그룹에 속한 모든 유저 조회</a>|`/group/:groupId/members`|✅
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9-%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0-:-POST--group-create">그룹 생성</a>|`/group/create`|✅
 POST|그룹에 채널 생성|`/group/:groupId/channel/create`|❌
