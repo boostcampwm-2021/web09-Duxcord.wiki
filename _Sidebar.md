@@ -13,6 +13,10 @@
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/ERD,-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0
 ">📊 ERD, 폴더트리</a></li>
 </ul>
+<h2>스프린트 계획</h2>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D">🍩 2주차</a></li>
+</ul>
 <h2>멘토링</h2>
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐶 1주차</a></li>
@@ -55,5 +59,4 @@
       <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki">11/5 금</a></li>
     </ul>
   </li>
-
 </ul>
