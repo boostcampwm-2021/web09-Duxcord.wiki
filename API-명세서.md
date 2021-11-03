@@ -25,5 +25,5 @@ POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%E
 METHOD | 기능 | URL | 완성
 --|--|--|--
 GET|채팅 채널의 페이징된 텍스트 조회|`/channel/:textChannelId?page=1`|❌
-POST|채팅 채널에 채팅 생성|`/channel/:textChannelId/create`|❌
+POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%ED%8C%85-%EC%B1%84%EB%84%90%EC%97%90-%EC%B1%84%ED%8C%85-%EC%83%9D%EC%84%B1-:-channel-:textChannelId-create">채팅 채널에 채팅 생성</a>|`/channel/:textChannelId/create`|✅
 POST|채팅 채널에 쓰레드 생성|`/channel/:textChannelId/thread/create`|❌
