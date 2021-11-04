@@ -26,4 +26,9 @@ METHOD | 기능 | URL | 완성
 --|--|--|--
 GET|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%ED%8C%85-%EC%B1%84%EB%84%90%EC%9D%98-%ED%8E%98%EC%9D%B4%EC%A7%95%EB%90%9C-%ED%85%8D%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-:-channel-:textChannelId-%3Fpage=1">채팅 채널의 페이징된 텍스트 조회</a>|`/channel/:textChannelId?page=1`|✅
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%ED%8C%85-%EC%B1%84%EB%84%90%EC%97%90-%EC%B1%84%ED%8C%85-%EC%83%9D%EC%84%B1-:-channel-:textChannelId-create">채팅 채널에 채팅 생성</a>|`/channel/:textChannelId/create`|✅
-POST|채팅 채널에 쓰레드 생성|`/channel/:textChannelId/thread/create`|❌
+
+## Text
+
+METHOD | 기능 | URL | 완성
+--|--|--|--
+POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%ED%8C%85%EC%97%90-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%83%9D%EC%84%B1-:-text-:textId-thread-create">채팅 채널에 쓰레드 생성</a>|`/text/:textId/thread/create`|✅
