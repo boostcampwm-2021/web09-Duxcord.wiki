@@ -16,7 +16,7 @@ POST | `/api/group/:groupId/channel/create`
 
 ```json
 {
-    "name": "회의실22",
+    "name": "회의실",
     "group": {
         "id": 1,
         "createdAt": "2021-11-04T02:52:53.590Z",
