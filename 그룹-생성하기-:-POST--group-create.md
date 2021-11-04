@@ -1,4 +1,4 @@
-Method | URI
+Method | URL
 --|--
 POST | `/api/group/create`
 
