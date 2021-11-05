@@ -1,6 +1,6 @@
 # ERD 설계
 
-![](https://i.imgur.com/3dUrCmR.png)
+![image](https://user-images.githubusercontent.com/48249505/140457096-48b26782-d1f2-4a0d-941b-115ce13e2f84.png)
 
 # 폴더구조
 
