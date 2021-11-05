@@ -44,6 +44,10 @@
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%B8%ED%94%84%EB%9F%B0-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B0%95%EC%9D%98-%EC%8A%A4%ED%84%B0%EB%94%94">🌠 인프런 타입스크립트 강의 스터디<a/></li>
 </ul>
+<h2>피어세션</h2>
+<ul>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🌵 2주차</a></li>
+</ul>
 <h2>회의록</h2>
 <ul>
   <li>⚽️ 1주차
