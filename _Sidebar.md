@@ -53,22 +53,7 @@
 </ul>
 <h2>회의록</h2>
 <ul>
-  <li>⚽️ 1주차
-    <ul>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.25-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/25 월</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.26-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/26 화</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.27-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/27 수</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.28-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/28 목</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/10.29-(%EA%B8%88)-%ED%9A%8C%EC%9D%98%EB%A1%9D">10/29 금</a></li>
-    </ul>
-  </li>
-  <li>🏀 2주차
-    <ul>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.1-(%EC%9B%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/1 월</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.2-(%ED%99%94)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/2 화</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.3-(%EC%88%98)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/3 수</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.4-(%EB%AA%A9)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/4 목</a></li>
-      <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/11.5-(%EA%B8%88)-%ED%9A%8C%EC%9D%98%EB%A1%9D">11/5 금</a></li>
-    </ul>
-  </li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">⚽️ 1주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">🏀 2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EC%9D%98%EB%A1%9D">⚾️ 3주차</a></li>
 </ul>
