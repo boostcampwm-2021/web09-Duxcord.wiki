@@ -32,4 +32,4 @@ POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%E
 METHOD | 기능 | URL | 완성
 --|--|--|--
 POST|<a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%B1%84%ED%8C%85%EC%97%90-%EC%8A%A4%EB%A0%88%EB%93%9C-%EC%83%9D%EC%84%B1">채팅 채널에 쓰레드 생성</a>|`/chat/:chatId/thread/create`|✅
-POST|채팅 좋아요 누르기|`/chat/:chatID/reaction`|❌
+POST|채팅 좋아요 누르기|`/chat/:chatID/reaction`|✅
