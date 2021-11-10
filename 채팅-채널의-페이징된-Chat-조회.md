@@ -5,6 +5,9 @@ GET | `/channel/:textChannelId?page=1`
 
 ## Response
 
+첫번째는 쓰레드가 있을 때,
+나머지는 쓰레드가 없을 때!!!
+
 ```json
 [
     {
