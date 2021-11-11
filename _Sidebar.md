@@ -43,6 +43,7 @@
 <h2>개발 일지</h2>
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1%EB%B2%95%F0%9F%93%9A">📒 테스트 코드 작성법<a/></li>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/State,-Rerendering,-Shallow-Compare">📘 setState, mutate 시 주의사항</a></li>
 </ul>
 <h2>스터디</h2>
 <ul>
