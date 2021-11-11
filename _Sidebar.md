@@ -22,6 +22,7 @@
 <ul>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐶 1주차</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐱 2주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/3%EC%A3%BC%EC%B0%A8-%EB%A9%98%ED%86%A0%EB%A7%81">🐸 3주차</a></li>
 </ul>
 <h2>데일리 스크럼</h2>
 <ul>
