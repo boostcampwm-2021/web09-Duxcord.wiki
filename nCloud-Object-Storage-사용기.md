@@ -155,7 +155,7 @@ Postman에 `AWS S3`를 검색하면 많은 글이 나오는데 `Collections`에 
 
 ![image](https://user-images.githubusercontent.com/73640737/142000041-f6c29b4a-af06-4fc9-94c8-cdb491930ec9.png)
 
-`Content-MD5`는 알아서 넣어준다고 한다 허허 신기하구려~
+`Content-MD5`는 알아서 넣어준다 허허 신기하구려~
 
 `BODY`에는 `XML`로 아래와 같이 적어준다.
 
