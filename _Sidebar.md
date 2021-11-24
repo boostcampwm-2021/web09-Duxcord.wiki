@@ -61,6 +61,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%E2%9C%8C%EF%B8%8F%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%B6%80%EB%B6%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0
 ">✌️ 함수형 프로그래밍 부분적으로 도입하기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/pre-signed-url%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0">📙 nCloud 2탄: pre-signed url 적용하기</a>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%8C%ED%96%A5%EA%B3%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B3%BC%EB%A5%A8-%EC%B8%A1%EC%A0%95">🎃 음향계를 이용한 사용자 볼륨 측정</a>
 </ul>
 <h2>스터디</h2>
 <ul>
