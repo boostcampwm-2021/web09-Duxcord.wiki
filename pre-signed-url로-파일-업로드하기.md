@@ -149,7 +149,12 @@ cors 설정을 해줘야되나? 이미 지난 번에 했는데....ㅠㅠㅠ
 
 CORS 설정에 <AllowedMethod>HEAD</AllowedMethod>도 추가해봤는데 해결이 되지 않았다.
 
+이미지가 업로드되는 경우와 되지 않는 경우의 헤더를 비교해보았다. 요청이 거절되는 것 같았다.
+
 <img width="549" alt="Scheme https" src="https://user-images.githubusercontent.com/73640737/143183221-532f62c7-de19-47cc-a27e-6bc27eb23b8f.png">
+<img width="549" alt="Scheme https" src="https://user-images.githubusercontent.com/73640737/143194083-2a573185-3b3c-419a-a4fe-2a7293a2f9fe.png">
+<img width="550" alt="® Content-Length 14954" src="https://user-images.githubusercontent.com/73640737/143194008-13412ce2-d99f-4250-90ac-860b9ef71cd1.png">
+<img width="549" alt="® Sec-Fetch-Site cross-site" src="https://user-images.githubusercontent.com/73640737/143194110-df2660e9-8add-4177-b7c3-f3bb28a99c4a.png">
 
 pre-signed url을 확인해보니 `SignatureDoesNotMatch`라는 오류가 나타났다.
 
@@ -157,7 +162,7 @@ pre-signed url을 확인해보니 `SignatureDoesNotMatch`라는 오류가 나타
 
 ### 5. signatureVersion 설정하기
 
-SignatureDoesNotMatch를 stack overflow에 검색해서 <a href="https://stackoverflow.com/questions/30518899/amazon-s3-how-to-fix-the-request-signature-we-calculated-does-not-match-the-s">해결방법이 담긴 글</a>을 찾았다!
+`SignatureDoesNotMatch`를 stack overflow에 검색해서 <a href="https://stackoverflow.com/questions/30518899/amazon-s3-how-to-fix-the-request-signature-we-calculated-does-not-match-the-s">해결방법이 담긴 글</a>을 찾았다!
 
 S3를 생성할 때 `signatureVersion: 'v4'`를 적용해야 된다고 한다.
 
@@ -189,7 +194,10 @@ pre-signed url을 요청할 때 params에 `ACL: 'public-read'`을 추가하고
 
 ![image](https://user-images.githubusercontent.com/73640737/143182783-4c243566-e453-4983-9e07-89025a23a363.png)
 
-짜란!! 업로드 된다!! 
+짜란!! 업로드 된다!! 성공한 결과!
+
+![image](https://user-images.githubusercontent.com/73640737/143195090-fa9563b8-0f0b-4cce-a9d2-f7758b9ef614.png)
+![image](https://user-images.githubusercontent.com/73640737/143195153-18f67b48-945a-4edc-b456-274025454c54.png)
 
 보안을 버리지 않을 수 있게 되어서 다행이다 ㅎㅎ
 
