@@ -152,8 +152,9 @@ CORS 설정에 <AllowedMethod>HEAD</AllowedMethod>도 추가해봤는데 해결�
 이미지가 업로드되는 경우와 되지 않는 경우의 헤더를 비교해보았다. 요청이 거절되는 것 같았다.
 
 <img width="549" alt="Scheme https" src="https://user-images.githubusercontent.com/73640737/143183221-532f62c7-de19-47cc-a27e-6bc27eb23b8f.png">
-<img width="549" alt="Scheme https" src="https://user-images.githubusercontent.com/73640737/143194083-2a573185-3b3c-419a-a4fe-2a7293a2f9fe.png">
 <img width="550" alt="® Content-Length 14954" src="https://user-images.githubusercontent.com/73640737/143194008-13412ce2-d99f-4250-90ac-860b9ef71cd1.png">
+
+<img width="549" alt="Scheme https" src="https://user-images.githubusercontent.com/73640737/143194083-2a573185-3b3c-419a-a4fe-2a7293a2f9fe.png">
 <img width="549" alt="® Sec-Fetch-Site cross-site" src="https://user-images.githubusercontent.com/73640737/143194110-df2660e9-8add-4177-b7c3-f3bb28a99c4a.png">
 
 pre-signed url을 확인해보니 `SignatureDoesNotMatch`라는 오류가 나타났다.
