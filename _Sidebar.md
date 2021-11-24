@@ -60,6 +60,7 @@
 ">📗 nCloud Object Storage 사용기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%E2%9C%8C%EF%B8%8F%ED%95%A8%EC%88%98%ED%98%95-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D-%EB%B6%80%EB%B6%84%EC%A0%81%EC%9C%BC%EB%A1%9C-%EB%8F%84%EC%9E%85%ED%95%98%EA%B8%B0
 ">✌️ 함수형 프로그래밍 부분적으로 도입하기</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/pre-signed-url-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0">nCloud 2탄: pre-signed url로 파일 업로드하기</a>
 </ul>
 <h2>스터디</h2>
 <ul>
