@@ -77,5 +77,6 @@
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🌵 2주차</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🌴 3주차</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-4%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🍀 4주차</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EA%B7%B8%EB%A3%B9%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-5%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98">🌲 5주차</a></li>
 
 </ul>
