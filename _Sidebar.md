@@ -46,6 +46,7 @@
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/3%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">🌸 3주차</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/4%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">💪 4주차</a></li>
   <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/5%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">🔥 5주차</a></li>
+  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/6%EC%A3%BC%EC%B0%A8-%EA%B0%9C%EC%9D%B8-%ED%9A%8C%EA%B3%A0">❤️ 6주차</a></li>
 </ul>
 <h2>위클리 그룹 회고</h2>
 <ul>
