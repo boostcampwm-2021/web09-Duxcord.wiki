@@ -26,6 +26,10 @@ object, array의 같고 다름을 비교할 때 attribute를 비교하지 않고
 
 
 이 때 **1,2**의 경우 변경이 있다는걸 감지하는 방법은 위의 **Shallow Compare**이다.
+아래는 리액트 공식 문서에서의 설명이다. 
+![image](https://user-images.githubusercontent.com/48249505/143815227-f3e3091a-675c-4711-a4a3-5eb8c7b3053b.png)
+
+더 정확하게는 [Object.is](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Object/is) 메서드를 사용하여 얕은 비교를 실행한다. 
 
 ```typescript
 const [todos, setTodos] = useState([])
@@ -55,3 +59,6 @@ const updateTodos = (newTodo:string) => {
 
 따라서 상태를 update할 때는 같은 참조를 가진 걸로 업데이트하면 안된다!!!
 
+
+## 참고 문헌
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Object/is
