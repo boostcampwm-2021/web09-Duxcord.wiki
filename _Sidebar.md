@@ -68,8 +68,8 @@
 ">✌️ 함수형 프로그래밍 부분적으로 도입하기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/pre-signed-url%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0">📙 nCloud 2탄: pre-signed url 적용하기</a>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%8C%ED%96%A5%EA%B3%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B3%BC%EB%A5%A8-%EC%B8%A1%EC%A0%95">🎃 음향계를 이용한 사용자 볼륨 측정</a>
-</ul>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%B0%80%EA%B0%80%EB%A3%A8%EB%B6%80%ED%84%B0-%EB%B0%98%EC%A3%BD%ED%95%9C-%ED%86%A0%EC%8A%A4%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0">🍞 밀가루부터 반죽해서 토스트 만들기</a></li>
+</ul>
 <h2>스터디</h2>
 <ul>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%B8%ED%94%84%EB%9F%B0-%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8-%EA%B0%95%EC%9D%98-%EC%8A%A4%ED%84%B0%EB%94%94">🌠 인프런 타입스크립트 강의 스터디<a/></li>
