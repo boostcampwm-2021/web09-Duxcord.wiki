@@ -9,7 +9,7 @@
 <ul>
   <li><a href="https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=317%3A4063">🎨 Figma-프로토타입,기획서</a></li>
   <li><a href="https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0">🗂 Backlog</a></li>
-  <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C">📡 API</a></li>
+  <li><a href="https://documenter.getpostman.com/view/14299488/UVJcncc2">📡 API</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/ERD,-%ED%8F%B4%EB%8D%94%EA%B5%AC%EC%A1%B0
 ">📊 ERD, 폴더트리</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D">💡 회의록</a></li>
