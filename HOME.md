@@ -12,6 +12,8 @@
 
 [Backlog - 프로젝트 백로그](https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0)
 
+[API 명세서](https://documenter.getpostman.com/view/14299488/UVJcncc2)
+
 ![](https://i.imgur.com/IpDCkOh.png)
 
 ![](https://i.imgur.com/MQ3C8qi.jpg)
