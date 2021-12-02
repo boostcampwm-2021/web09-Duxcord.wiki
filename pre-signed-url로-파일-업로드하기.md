@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/48249505/144449045-28aee9a6-5a22-4fae-b98c-82065240b4eb.png)
+
 ## 개요
 
 ### 1. 배경
