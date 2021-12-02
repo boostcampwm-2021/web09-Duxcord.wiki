@@ -7,14 +7,13 @@
 ## client
 
 ```
-Client
+client
 ├── public
 │   ├── fonts
 │   ├── images
 │   └── sounds
 └── src
     ├── assets
-    │   └── icons
     ├── components
     │   ├── ChannelHeader
     │   ├── Chat
@@ -36,17 +35,6 @@ Client
     │   │       ├── MyVideo
     │   │       └── OtherVideo
     │   ├── Modal
-    │   │   ├── ChannelCreate
-    │   │   │   └── ChannelTypeItem
-    │   │   ├── ChannelDelete
-    │   │   ├── GroupAdd
-    │   │   ├── GroupCreate
-    │   │   ├── GroupDelete
-    │   │   ├── GroupInvite
-    │   │   ├── GroupJoin
-    │   │   ├── Logout
-    │   │   ├── UserEdit
-    │   │   └── UserInformation
     │   ├── SideBar
     │   │   ├── Channels
     │   │   │   ├── ChannelListItem
@@ -70,13 +58,6 @@ Client
     │   ├── SignIn
     │   └── SignUp
     ├── redux
-    │   ├── groupConnection
-    │   ├── selectedChannel
-    │   ├── selectedChat
-    │   ├── selectedGroup
-    │   ├── selectedUser
-    │   ├── toast
-    │   └── userDevice
     ├── styles
     ├── types
     └── utils
