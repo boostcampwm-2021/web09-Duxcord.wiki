@@ -38,7 +38,6 @@ client
     │   ├── SideBar
     │   │   ├── Channels
     │   │   │   ├── ChannelListItem
-    │   │   │   │   └── ChannelMeetingCount
     │   │   │   └── MeetingUserList
     │   │   ├── GroupNav
     │   │   ├── GroupSetting
@@ -49,7 +48,6 @@ client
     │       ├── Icons
     │       ├── RestrictedRoute
     │       └── Toast
-    │           └── Item
     ├── hooks
     ├── pages
     │   ├── Loading
