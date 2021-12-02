@@ -67,18 +67,19 @@ client
 ## server
 
 ```
-src
-├── controllers
-│   └── socket
-├── db
-│   ├── entities
-│   └── repositories
-├── loaders
-├── messages
-├── routes
-│   └── api
-├── types
-│   └── socket
-└── utils
-    └── validators
+server
+└── src
+    ├── controllers
+    │   └── socket
+    ├── db
+    │   ├── entities
+    │   └── repositories
+    ├── loaders
+    ├── messages
+    ├── routes
+    │   └── api
+    ├── types
+    │   └── socket
+    └── utils
+        └── validators
 ```
