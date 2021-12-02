@@ -6,4 +6,100 @@
 
 ## client
 
-![Untitled Diagram drawio](https://user-images.githubusercontent.com/73640737/139690113-cb4d02b7-48d8-497f-9559-04686fc98be5.png)
+```
+Client
+├── public
+│   ├── fonts
+│   ├── images
+│   └── sounds
+└── src
+    ├── assets
+    │   └── icons
+    ├── components
+    │   ├── ChannelHeader
+    │   ├── Chat
+    │   │   ├── ChatInput
+    │   │   ├── ChatList
+    │   │   │   └── ChatItem
+    │   │   │       ├── AddChatReaction
+    │   │   │       ├── ChatReaction
+    │   │   │       └── ThreadPreview
+    │   │   ├── FileItem
+    │   │   ├── Thread
+    │   │   │   └── ThreadItem
+    │   │   └── UserConnection
+    │   ├── Meet
+    │   │   ├── MeetChat
+    │   │   └── MeetVideo
+    │   │       ├── FocusedVideo
+    │   │       ├── MeetButton
+    │   │       ├── MyVideo
+    │   │       └── OtherVideo
+    │   ├── Modal
+    │   │   ├── ChannelCreate
+    │   │   │   └── ChannelTypeItem
+    │   │   ├── ChannelDelete
+    │   │   ├── GroupAdd
+    │   │   ├── GroupCreate
+    │   │   ├── GroupDelete
+    │   │   ├── GroupInvite
+    │   │   ├── GroupJoin
+    │   │   ├── Logout
+    │   │   ├── UserEdit
+    │   │   └── UserInformation
+    │   ├── SideBar
+    │   │   ├── Channels
+    │   │   │   ├── ChannelListItem
+    │   │   │   │   └── ChannelMeetingCount
+    │   │   │   └── MeetingUserList
+    │   │   ├── GroupNav
+    │   │   ├── GroupSetting
+    │   │   └── Profile
+    │   └── common
+    │       ├── Background
+    │       ├── Empty
+    │       ├── Icons
+    │       ├── RestrictedRoute
+    │       └── Toast
+    │           └── Item
+    ├── hooks
+    ├── pages
+    │   ├── Loading
+    │   ├── Main
+    │   ├── NotFound
+    │   ├── SignIn
+    │   └── SignUp
+    ├── redux
+    │   ├── groupConnection
+    │   ├── selectedChannel
+    │   ├── selectedChat
+    │   ├── selectedGroup
+    │   ├── selectedUser
+    │   ├── toast
+    │   └── userDevice
+    ├── styles
+    ├── types
+    └── utils
+        ├── api
+        ├── constants
+        └── test
+```
+
+## server
+
+```
+src
+├── controllers
+│   └── socket
+├── db
+│   ├── entities
+│   └── repositories
+├── loaders
+├── messages
+├── routes
+│   └── api
+├── types
+│   └── socket
+└── utils
+    └── validators
+```
