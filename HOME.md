@@ -4,17 +4,7 @@
 
 ## 🐤 프로젝트 소개
 
-> **DISCORD + SLACK + ZOOM**
-
-### 🦆 오리들은 한다 협업을 꽥!! 🦆
-
-[Figma - 프로토타입, 기획서](https://www.figma.com/file/ZXDGBL14spjQN5Sg5oNKmk/F4---Dukscord-team-library?node-id=0%3A1)
-
-[Backlog - 프로젝트 백로그](https://docs.google.com/spreadsheets/d/1ZE9i0EBaLrRuUyG1Lm7QnRl2xQV2y2bbJFFlxtXfe3s/edit#gid=0)
-
-[API 명세서](https://documenter.getpostman.com/view/14299488/UVJcncc2)
-
-****
+// 움짤 집어넣기 !
 
 ## 🐤 팀원소개
 |J018|J032|J060|J116|
