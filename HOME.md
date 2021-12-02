@@ -21,6 +21,7 @@
 |:---:|:---:|:---:|:---:|
 |<img src="https://avatars.githubusercontent.com/u/73640737?v=4?s=460&u=dc79c2f93cc7fdc2c75696b59433bf429963ca29&v=4" width=300/>|<img src="https://avatars.githubusercontent.com/u/48249505?v=4?s=460&u=ed005162bf29e3c9b4b633d1ae9b1018a971fbb3&v=4" width=300/>|<img src="https://avatars.githubusercontent.com/u/77329061?v=4?s=460&u=f0a5173d2be366e80452962fbfaf7864cc80ab0f&v=4" width=300/>|<img src="https://avatars.githubusercontent.com/u/52554235?s=460&u=f0a5173d2be366e80452962fbfaf7864cc80ab0f&v=4" width=300/>|
 |[김나정](https://github.com/Najeong-Kim)|[김서진](https://github.com/SeojinSeojin)|[김찬희](https://github.com/superLipbalm)|[신효근](https://github.com/shinhyogeun)|
+|개발계의 뽀로로|깃허브의 흑마법사|아! 생각났다!|개발하는 연기천재|
 
 ## 🐤 Why?
 
@@ -42,10 +43,18 @@
 
 ## 🐤 기술 스택
 
-- Language : TypeScript
-- Front : React, Redux, SWR, styled-components
-- Back : node.js, express, TypeORM
-- Test : Jest, React Testing Library
-- Database : MySQL
-- CI : Github Issue, Project
-- CD : Github Action
+<table width="100">
+	<tr><th>type</th><th>tech stacks</th></tr>
+	<tr><td>Common</td><td><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/></td></tr>
+	<tr><td>Client</td><td><img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white"/>
+  <img src="https://img.shields.io/badge/redux-764ABC?style=flat-square&logo=Redux&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SWR-E5E5E5?style=flat-square"/>
+  <img src="https://img.shields.io/badge/styled--components-DB7093?style=flat-square&logo=styled-components&logoColor=white"/></td></tr>
+  <tr><td>Server</td><td><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white"/>
+  <img src="https://img.shields.io/badge/express-000000?style=flat-square&logo=Express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white"/>
+  <img src="https://img.shields.io/badge/TypeORM-FF4716?style=flat-square&logo=%20Actions&logoColor=white"/></td></tr>
+  <tr><td>Test, CI/CD</td><td><img src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=Jest&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React%20Testing%20Library-121212?style=flat-square&logo=Testing Library&logoColor=E33332"/>
+  <img src="https://img.shields.io/badge/github action-2671E5?style=flat-square&logo=GitHub%20Actions&logoColor=white"/></td></tr>
+</table>
