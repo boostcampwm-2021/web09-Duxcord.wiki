@@ -2,7 +2,7 @@
 
 ## 🐤 프로젝트 소개
 
-// 움짤 집어넣기 !
+<img width="1552" alt="KakaoTalk_Photo_2021-12-03-09-27-06" src="https://user-images.githubusercontent.com/73640737/144559488-f24ae7bf-3e1e-416a-9db3-2536e2f65b2e.png">
 
 ## 🐤 팀원소개
 |J018|J032|J060|J116|
