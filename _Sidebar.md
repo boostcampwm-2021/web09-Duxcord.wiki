@@ -26,6 +26,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%8C%ED%96%A5%EA%B3%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%B3%BC%EB%A5%A8-%EC%B8%A1%EC%A0%95">🎃 음향계를 이용한 사용자 볼륨 측정</a>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%B0%80%EA%B0%80%EB%A3%A8%EB%B6%80%ED%84%B0-%EB%B0%98%EC%A3%BD%ED%95%9C-%ED%86%A0%EC%8A%A4%ED%8A%B8-%EB%A7%8C%EB%93%A4%EA%B8%B0">🍞 밀가루부터 반죽해서 토스트 만들기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%ED%84%B0%EB%A5%BC-%EC%95%84%EC%8B%AD%EB%8B%88%EA%B9%8C%3F">✨ 데코레이터를 아십니까?</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A8%EB%8B%AC-%EB%A7%8C%EB%93%A4%EA%B8%B0">🦷 세계관 최고 사골 모달 만들기</a></li>
 </ul>
 <h2>스프린트 계획</h2>
 <ul>
