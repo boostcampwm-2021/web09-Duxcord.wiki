@@ -10,7 +10,7 @@
 
 ### **Mesh Networking**
 
-![Untitled 1](https://user-images.githubusercontent.com/77329061/144751906-5041bda7-d656-46e4-b959-1bf22b742c8f.png)
+<img src="https://user-images.githubusercontent.com/77329061/144450216-dba9f997-adae-4885-8d2c-eafa57502912.png" width="400">
 
 각 클라이언트가 서로 P2P 방식으로 직접 연결해 미디어 스트림을 주고 받습니다.
 
@@ -19,7 +19,7 @@
 
 ### **Selective Forwarding Unit(SFU)**
 
-![Untitled 2](https://user-images.githubusercontent.com/77329061/144751907-01b57d75-ed79-453d-991b-94fa492c3805.png)
+<img src="https://user-images.githubusercontent.com/77329061/144450242-9eaac2ae-32a6-4724-a799-3c4a098c9efb.png" width="400">
 
 각 클라이언트는 미디어 스트림을 서버에 전달하고, 서버는 전달받은 미디어 스트림을 가공하지 않고 그대로 다른 클라이언트들에게 전달해줍니다.
 
@@ -28,7 +28,7 @@
 
 ### **Multipoint Control Unit(MCU)**
 
-![Untitled 3](https://user-images.githubusercontent.com/77329061/144751908-db0a7e86-c195-419c-84a5-2558b7c74180.png)
+<img src="https://user-images.githubusercontent.com/77329061/144450223-b30637e1-3ab5-401a-8040-94612991f8b0.png" width="400">
 
 각 클라이언트의 미디어 스트림을 서버에서 믹싱해 다른 클라이언트에게 전달하는 방식입니다.
 
