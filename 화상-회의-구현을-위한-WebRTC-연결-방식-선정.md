@@ -1,5 +1,3 @@
-![Untitled](https://user-images.githubusercontent.com/77329061/144751909-11524d35-7ae9-4653-8af1-7e429ead94e7.png)
-
 ## 고민
 
  WebRTC를 이용해 화상 회의를 구현하기 전 WebRTC 연결 방식 중 대표적인 방식인 Mesh Networking(P2P), Selective Forwarding Unit(SFU), Multipoint Control Unit(MCU) 중 어떤 방식이 저희 프로젝트에 가장 적합할지 선택해야 했습니다. 시간적인 제약이 있기에 한번 결정하게 되면 다른 방식으로 변경하기 어려웠기에 각 방식의 장단점에 대해 알아보고 신중하게 결정하기로 하였습니다.
