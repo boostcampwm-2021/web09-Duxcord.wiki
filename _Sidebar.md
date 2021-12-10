@@ -29,6 +29,7 @@
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EB%AA%A8%EB%8B%AC-%EB%A7%8C%EB%93%A4%EA%B8%B0">🦷 세계관 최강 사골: 모달 만들기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%9D%B8%EC%83%9D%EB%84%A4%EC%BB%B7-%EC%B4%AC%EC%98%81-%EA%B8%B0%EB%8A%A5-%EA%B0%9C%EB%B0%9C%EA%B8%B0">📸 인생 네컷 기능 만들기</a></li>
 <li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%ED%99%94%EC%83%81-%ED%9A%8C%EC%9D%98-%EA%B5%AC%ED%98%84%EC%9D%84-%EC%9C%84%ED%95%9C-WebRTC-%EC%97%B0%EA%B2%B0-%EB%B0%A9%EC%8B%9D-%EC%84%A0%EC%A0%95">🔌 화상 회의 구현을 위한 WebRTC 연결 방식 선정</a></li>
+<li><a href="https://github.com/boostcampwm-2021/web09-Duxcord/wiki/%EC%8B%A4%EC%8B%9C%EA%B0%84-%EC%B1%84%ED%8C%85-%EA%B5%AC%ED%98%84-%EB%B0%A9%EC%8B%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EB%AF%BC">⌨ 실시간 채팅 구현 방식에 대한 고민</a></li>
 </ul>
 <h2>스프린트 계획</h2>
 <ul>
